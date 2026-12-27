@@ -1,0 +1,226 @@
+[
+ {
+  "start": "0x0046DFA0",
+  "note": "same library function as in Burnout Revenge, XONLINE"
+ },
+ {
+  "start": "0x00471F2B",
+  "note": "same library function as in Burnout Revenge, XONLINE"
+ },
+ {
+  "start": "0x00478B73",
+  "note": "same library function as in Burnout Revenge, XONLINE"
+ },
+ {
+  "start": "0x0047A96C",
+  "note": "same library function as in Burnout Revenge, XONLINE"
+ },
+ {
+  "start": "0x0047AB80",
+  "note": "same library function as in Burnout Revenge, XONLINE"
+ },
+ {
+  "start": "0x0047D6AB",
+  "note": "same library function as in Burnout Revenge, XONLINE"
+ },
+ {
+  "start": "0x0047D6BA",
+  "note": "same library function as in Burnout Revenge, XONLINE"
+ },
+ {
+  "start": "0x0047E69B",
+  "note": "same library function as in Burnout Revenge, XONLINE"
+ },
+ {
+  "start": "0x0047FA80",
+  "note": "same library function as in Burnout Revenge, XONLINE"
+ },
+ {
+  "start": "0x00486533",
+  "note": "same library function as in Burnout Revenge, XNET"
+ },
+ {
+  "start": "0x00486539",
+  "note": "same library function as in Burnout Revenge, XNET"
+ },
+ {
+  "start": "0x00496585",
+  "note": "same library function as in Burnout Revenge, D3D"
+ },
+ {
+  "start": "0x00498153",
+  "note": "same library function as in Burnout Revenge, D3D"
+ },
+ {
+  "start": "0x004C4A22",
+  "note": "same library function as in Burnout Revenge, XGRPH"
+ },
+ {
+  "start": "0x004C8B65",
+  "note": "same library function as in Burnout Revenge, DSOUND"
+ },
+ {
+  "start": "0x004C9634",
+  "note": "same library function as in Burnout Revenge, DSOUND"
+ },
+ {
+  "start": "0x004C9740",
+  "note": "same library function as in Burnout Revenge, DSOUND"
+ },
+ {
+  "start": "0x004C974A",
+  "note": "same library function as in Burnout Revenge, DSOUND"
+ },
+ {
+  "start": "0x004C984C",
+  "note": "same library function as in Burnout Revenge, DSOUND"
+ },
+ {
+  "start": "0x004D32D6",
+  "note": "same library function as in Burnout Revenge, DSOUND"
+ },
+ {
+  "start": "0x008599AC",
+  "note": "same library function as in Burnout Revenge, XPP"
+ },
+ {
+  "start": "0x0085B463",
+  "note": "same library function as in Burnout Revenge, XPP"
+ },
+ {
+  "start": "0x0085D177",
+  "note": "same library function as in Burnout Revenge, XPP"
+ },
+ {
+  "start": "0x0085D5AC",
+  "note": "same library function as in Burnout Revenge, XPP"
+ },
+ {
+  "start": "0x0085DBCB",
+  "note": "same library function as in Burnout Revenge, XPP"
+ },
+ {
+  "start": "0x0085F43E",
+  "note": "same library function as in Burnout Revenge, XPP"
+ },
+ {
+  "start": "0x0085FD57",
+  "note": "same library function as in Burnout Revenge, XPP"
+ },
+ {
+  "start": "0x00526030",
+  "note": "pointer from .text 0x002A63DC"
+ },
+ {
+  "start": "0x00666CB0",
+  "note": "pointer from .text 0x002B1E90"
+ },
+ {
+  "start": "0x00666E00",
+  "note": "pointer from .text 0x002B1EC0"
+ },
+ {
+  "start": "0x006B60A0",
+  "note": "pointer from LAISIVER 0x006BE673"
+ },
+ {
+  "start": "0x002CC920",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x002E8E90",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x002EE400",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x00326520",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x00326530",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x00326590",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x003B0B10",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x003C1880",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x003C9AA0",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x004FCE10",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x0054BED0",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x00553C50",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x00563240",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x00600080",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x00633C30",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x00647CB0",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x0066A640",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x0066A6A0",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x0070C990",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x00737CE0",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x00775440",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x0077D7C0",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x0078B960",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x007A61A0",
+  "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x0080E850",
+  "note": "only its address is taken, by a mov or push in the code"
+ }
+]

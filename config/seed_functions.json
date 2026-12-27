@@ -1,0 +1,746 @@
+[
+ {
+  "start": "0x00080847",
+  "note": "pointer from D3DX 0x004B560A, inside 0x00080720"
+ },
+ {
+  "start": "0x00085081",
+  "note": "pointer from .text 0x000E437C, inside 0x00085050"
+ },
+ {
+  "start": "0x000C5E20",
+  "note": "pointer from .text 0x000C779D, inside 0x000C5DA0"
+ },
+ {
+  "start": "0x000D60D0",
+  "note": "pointer from .text 0x000E419B"
+ },
+ {
+  "start": "0x000F5080",
+  "note": "pointer from ISLAND 0x005B4909"
+ },
+ {
+  "start": "0x000F648E",
+  "note": "pointer from .text 0x002AB8F5, inside 0x000F6300"
+ },
+ {
+  "start": "0x00221440",
+  "note": "pointer from D3DX 0x004B5984"
+ },
+ {
+  "start": "0x002C2B70",
+  "note": "pointer from DEFAEVEL 0x004D5E67, inside 0x002C2B00"
+ },
+ {
+  "start": "0x002C81C0",
+  "note": "pointer from .text 0x0036116C"
+ },
+ {
+  "start": "0x002CCA00",
+  "note": "pointer from .text 0x003546A2"
+ },
+ {
+  "start": "0x002CDBC0",
+  "note": "pointer from .text 0x003616B0"
+ },
+ {
+  "start": "0x002CE8C0",
+  "note": "pointer from .text 0x003617B5"
+ },
+ {
+  "start": "0x002DE910",
+  "note": "pointer from .text 0x00331AFB"
+ },
+ {
+  "start": "0x002E60C0",
+  "note": "pointer from .text 0x002A1A5C"
+ },
+ {
+  "start": "0x002EAC90",
+  "note": "pointer from .text 0x003651D2"
+ },
+ {
+  "start": "0x002F3170",
+  "note": "pointer from .text 0x003526B2"
+ },
+ {
+  "start": "0x002F7B00",
+  "note": "pointer from .text 0x002A1B7C"
+ },
+ {
+  "start": "0x0030C380",
+  "note": "pointer from .text 0x00366700"
+ },
+ {
+  "start": "0x0030EFD0",
+  "note": "pointer from .text 0x003392CD"
+ },
+ {
+  "start": "0x0031DF30",
+  "note": "pointer from .text 0x0033B6F9"
+ },
+ {
+  "start": "0x003265A0",
+  "note": "pointer from .text 0x00328B6B, inside 0x00326575"
+ },
+ {
+  "start": "0x0032DEB0",
+  "note": "pointer from .text 0x0036D15F"
+ },
+ {
+  "start": "0x0033CAF0",
+  "note": "pointer from .text 0x0036DF97"
+ },
+ {
+  "start": "0x003519D0",
+  "note": "pointer from .text 0x00370F20"
+ },
+ {
+  "start": "0x00356AA0",
+  "note": "pointer from .text 0x00358270"
+ },
+ {
+  "start": "0x0035C4B0",
+  "note": "pointer from .text 0x0035CBDE"
+ },
+ {
+  "start": "0x0035C920",
+  "note": "pointer from .text 0x0037173B"
+ },
+ {
+  "start": "0x0038DED0",
+  "note": "pointer from .text 0x0039F889"
+ },
+ {
+  "start": "0x00392310",
+  "note": "pointer from .text 0x002A138C"
+ },
+ {
+  "start": "0x003939C0",
+  "note": "pointer from .text 0x003C185C, inside 0x00393960"
+ },
+ {
+  "start": "0x00397DB0",
+  "note": "pointer from .text 0x003C521C, inside 0x00397D60"
+ },
+ {
+  "start": "0x0039DBA0",
+  "note": "pointer from .text 0x003EB92C"
+ },
+ {
+  "start": "0x003A0280",
+  "note": "pointer from .text 0x002BC3C5"
+ },
+ {
+  "start": "0x003C0A10",
+  "note": "pointer from .text 0x00329F0C"
+ },
+ {
+  "start": "0x003C18B0",
+  "note": "pointer from .text 0x003ED290, inside 0x003C1850"
+ },
+ {
+  "start": "0x003C5240",
+  "note": "pointer from .text 0x003ED4F0, inside 0x003C5210"
+ },
+ {
+  "start": "0x003C9150",
+  "note": "pointer from .text 0x003ED6CC"
+ },
+ {
+  "start": "0x003C9AD0",
+  "note": "pointer from .text 0x003ED78C, inside 0x003C9A70"
+ },
+ {
+  "start": "0x003CB8FF",
+  "note": "pointer from LAISIVER 0x006C66A1, inside 0x003CB510"
+ },
+ {
+  "start": "0x0046D759",
+  "note": "pointer from XONLINE 0x0046FE21"
+ },
+ {
+  "start": "0x004752C0",
+  "note": "pointer from XON_RD 0x00AB19F0"
+ },
+ {
+  "start": "0x0048E1B4",
+  "note": "pointer from XNET 0x0048EBE7"
+ },
+ {
+  "start": "0x004E2EF0",
+  "note": "pointer from SAINT_LO 0x004F3AB2"
+ },
+ {
+  "start": "0x004E4C00",
+  "note": "pointer from SAINT_LO 0x0052A604"
+ },
+ {
+  "start": "0x004E55E0",
+  "note": "pointer from SAINT_LO 0x004FFFC9"
+ },
+ {
+  "start": "0x004E9CE0",
+  "note": "pointer from SAINT_LO 0x005303B1"
+ },
+ {
+  "start": "0x004EAE10",
+  "note": "pointer from SAINT_LO 0x0051B525"
+ },
+ {
+  "start": "0x004F2470",
+  "note": "pointer from SAINT_LO 0x00510996"
+ },
+ {
+  "start": "0x004F3640",
+  "note": "pointer from SAINT_LO 0x00524AD2"
+ },
+ {
+  "start": "0x004F4350",
+  "note": "pointer from .text 0x002A51FC, inside 0x004F42D0"
+ },
+ {
+  "start": "0x004F4990",
+  "note": "pointer from .text 0x002A522C, inside 0x004F4900"
+ },
+ {
+  "start": "0x004F7110",
+  "note": "pointer from .text 0x002A516C, inside 0x004F7010"
+ },
+ {
+  "start": "0x004F7A70",
+  "note": "pointer from SAINT_LO 0x004FE68D"
+ },
+ {
+  "start": "0x004FBAB0",
+  "note": "pointer from .text 0x002A572C"
+ },
+ {
+  "start": "0x004FD260",
+  "note": "pointer from .text 0x002A584C, inside 0x004FD1E0"
+ },
+ {
+  "start": "0x004FD350",
+  "note": "pointer from .text 0x002A59CC"
+ },
+ {
+  "start": "0x004FDF70",
+  "note": "pointer from SAINT_LO 0x00523E14"
+ },
+ {
+  "start": "0x00506F80",
+  "note": "pointer from SAINT_LO 0x00522B62"
+ },
+ {
+  "start": "0x00507D10",
+  "note": "pointer from SAINT_LO 0x00511A5E"
+ },
+ {
+  "start": "0x0050FA30",
+  "note": "pointer from SAINT_LO 0x005313EE"
+ },
+ {
+  "start": "0x00510EC0",
+  "note": "pointer from .text 0x002A5DBC"
+ },
+ {
+  "start": "0x00511590",
+  "note": "pointer from .text 0x002A5E7C"
+ },
+ {
+  "start": "0x005182D0",
+  "note": "pointer from .text 0x002A5FCC, inside 0x005182A0"
+ },
+ {
+  "start": "0x0051AA70",
+  "note": "pointer from .text 0x002A5FFC"
+ },
+ {
+  "start": "0x0051ACA0",
+  "note": "pointer from .text 0x002A602C"
+ },
+ {
+  "start": "0x0051BB10",
+  "note": "pointer from SAINT_LO 0x00522907"
+ },
+ {
+  "start": "0x0051D0C0",
+  "note": "pointer from .text 0x002A605C, inside 0x0051C0F0"
+ },
+ {
+  "start": "0x0051D480",
+  "note": "pointer from .text 0x002A608C"
+ },
+ {
+  "start": "0x00521510",
+  "note": "pointer from SAINT_LO 0x0052F480"
+ },
+ {
+  "start": "0x00525CA0",
+  "note": "pointer from SAINT_LO 0x0052781B"
+ },
+ {
+  "start": "0x00528E90",
+  "note": "pointer from .text 0x002A646C"
+ },
+ {
+  "start": "0x0053E9B0",
+  "note": "pointer from NIGHDROP 0x0055C613"
+ },
+ {
+  "start": "0x00545760",
+  "note": "pointer from .text 0x002A742C"
+ },
+ {
+  "start": "0x0054E110",
+  "note": "pointer from NIGHDROP 0x0055695E"
+ },
+ {
+  "start": "0x00552730",
+  "note": "pointer from NIGHDROP 0x0055959A"
+ },
+ {
+  "start": "0x00553F00",
+  "note": "pointer from .text 0x002A7FDC"
+ },
+ {
+  "start": "0x00557D00",
+  "note": "pointer from .text 0x002A80FC"
+ },
+ {
+  "start": "0x005668D0",
+  "note": "pointer from .text 0x002A86FC"
+ },
+ {
+  "start": "0x0056DD70",
+  "note": "pointer from ISLAND 0x0059B1A9"
+ },
+ {
+  "start": "0x0057D510",
+  "note": "pointer from ISLAND 0x005A351E"
+ },
+ {
+  "start": "0x00584610",
+  "note": "pointer from .text 0x002AA91C"
+ },
+ {
+  "start": "0x005846C7",
+  "note": "pointer from SAINT_LO 0x005377CF"
+ },
+ {
+  "start": "0x0059BD20",
+  "note": "pointer from .text 0x002AB65C"
+ },
+ {
+  "start": "0x0059E610",
+  "note": "pointer from .text 0x002AB68C"
+ },
+ {
+  "start": "0x0059FAD0",
+  "note": "pointer from ISLAND 0x005AAD35"
+ },
+ {
+  "start": "0x005AE380",
+  "note": "pointer from ISLAND 0x005B03AD"
+ },
+ {
+  "start": "0x005B04F0",
+  "note": "pointer from ISLAND 0x005B0AB3"
+ },
+ {
+  "start": "0x005CF8B0",
+  "note": "pointer from MAYEIDGE 0x005ED798"
+ },
+ {
+  "start": "0x005CFA80",
+  "note": "pointer from .text 0x002ACECC"
+ },
+ {
+  "start": "0x005E89A0",
+  "note": "pointer from MAYEIDGE 0x005E9623"
+ },
+ {
+  "start": "0x005F9F60",
+  "note": "pointer from .text 0x002AE39C"
+ },
+ {
+  "start": "0x005FAA70",
+  "note": "pointer from FALAROAD 0x00603A7C"
+ },
+ {
+  "start": "0x005FDA10",
+  "note": "pointer from FALAROAD 0x00629410"
+ },
+ {
+  "start": "0x005FDBA0",
+  "note": "pointer from FALAROAD 0x0062425E"
+ },
+ {
+  "start": "0x006013C0",
+  "note": "pointer from FALAROAD 0x006149B2"
+ },
+ {
+  "start": "0x00605120",
+  "note": "pointer from FALAROAD 0x0060B7D3"
+ },
+ {
+  "start": "0x006058D0",
+  "note": "pointer from FALAROAD 0x0062870C"
+ },
+ {
+  "start": "0x00609F40",
+  "note": "pointer from FALAROAD 0x006294CE"
+ },
+ {
+  "start": "0x0060C880",
+  "note": "pointer from FALAROAD 0x00613298"
+ },
+ {
+  "start": "0x0061A720",
+  "note": "pointer from FALAROAD 0x0061C6D5"
+ },
+ {
+  "start": "0x0061FC10",
+  "note": "pointer from FALAROAD 0x00629C10"
+ },
+ {
+  "start": "0x006348C0",
+  "note": "pointer from .text 0x002AFB5C"
+ },
+ {
+  "start": "0x00637530",
+  "note": "pointer from .text 0x002AFEFC, inside 0x006374B0"
+ },
+ {
+  "start": "0x0063A540",
+  "note": "pointer from FUELLANT 0x00646821"
+ },
+ {
+  "start": "0x0063C380",
+  "note": "pointer from FUELLANT 0x0064130C"
+ },
+ {
+  "start": "0x0063F660",
+  "note": "pointer from .text 0x002B04AF"
+ },
+ {
+  "start": "0x00641750",
+  "note": "pointer from .text 0x002B06B7"
+ },
+ {
+  "start": "0x00645240",
+  "note": "pointer from .text 0x002B0830"
+ },
+ {
+  "start": "0x00646162",
+  "note": "pointer from .text 0x000294EC, inside 0x00645F31"
+ },
+ {
+  "start": "0x00649870",
+  "note": "pointer from FUELLANT 0x0064C760"
+ },
+ {
+  "start": "0x006597F0",
+  "note": "pointer from .text 0x002B136C"
+ },
+ {
+  "start": "0x00662650",
+  "note": "pointer from BLACARON 0x00669B3B"
+ },
+ {
+  "start": "0x006668C0",
+  "note": "pointer from .text 0x002B1E00"
+ },
+ {
+  "start": "0x00666B60",
+  "note": "pointer from .text 0x002B1E60"
+ },
+ {
+  "start": "0x006672D0",
+  "note": "pointer from .text 0x002B1FB0"
+ },
+ {
+  "start": "0x0066A700",
+  "note": "pointer from BLACARON 0x00676974"
+ },
+ {
+  "start": "0x0066CDF0",
+  "note": "pointer from .text 0x002B2530"
+ },
+ {
+  "start": "0x0066CF40",
+  "note": "pointer from .text 0x002B2560"
+ },
+ {
+  "start": "0x0066D090",
+  "note": "pointer from .text 0x002B2590"
+ },
+ {
+  "start": "0x00674070",
+  "note": "pointer from BLACARON 0x0067F6E5"
+ },
+ {
+  "start": "0x0068A000",
+  "note": "pointer from FOREST 0x00692C37"
+ },
+ {
+  "start": "0x0068CC30",
+  "note": "pointer from FOREST 0x0069D714"
+ },
+ {
+  "start": "0x00690370",
+  "note": "pointer from .text 0x002B34BC"
+ },
+ {
+  "start": "0x00691C80",
+  "note": "pointer from .text 0x002B354C"
+ },
+ {
+  "start": "0x00692B70",
+  "note": "pointer from FOREST 0x00698826"
+ },
+ {
+  "start": "0x00698720",
+  "note": "pointer from .text 0x002B39EC"
+ },
+ {
+  "start": "0x0069D900",
+  "note": "pointer from .text 0x002B3BD0"
+ },
+ {
+  "start": "0x006A22A0",
+  "note": "pointer from FOREST 0x006A30AE"
+ },
+ {
+  "start": "0x006B1A60",
+  "note": "pointer from .text 0x002B509C"
+ },
+ {
+  "start": "0x006B5EC0",
+  "note": "pointer from LAISIVER 0x006BE61B"
+ },
+ {
+  "start": "0x006BD520",
+  "note": "pointer from LAISIVER 0x006CCB45"
+ },
+ {
+  "start": "0x006C7560",
+  "note": "pointer from .text 0x002B56A0"
+ },
+ {
+  "start": "0x006CBB60",
+  "note": "pointer from LAISIVER 0x006EAE4F"
+ },
+ {
+  "start": "0x006CE540",
+  "note": "pointer from LAISIVER 0x006E9229"
+ },
+ {
+  "start": "0x006D45F0",
+  "note": "pointer from .text 0x002B5DC0"
+ },
+ {
+  "start": "0x006D4980",
+  "note": "pointer from LAISIVER 0x006E0888"
+ },
+ {
+  "start": "0x006F7A10",
+  "note": "pointer from CROSOADS 0x00715EBD"
+ },
+ {
+  "start": "0x006FAF60",
+  "note": "pointer from CROSOADS 0x0071FCE1"
+ },
+ {
+  "start": "0x006FBF00",
+  "note": "pointer from .text 0x002B67A0"
+ },
+ {
+  "start": "0x00705ED0",
+  "note": "pointer from .text 0x002B7270"
+ },
+ {
+  "start": "0x0070A4A0",
+  "note": "pointer from CROSOADS 0x0072C495"
+ },
+ {
+  "start": "0x0070B4D0",
+  "note": "pointer from .text 0x002B768C"
+ },
+ {
+  "start": "0x00714EF0",
+  "note": "pointer from CROSOADS 0x0072B7F1"
+ },
+ {
+  "start": "0x00717810",
+  "note": "pointer from .text 0x002B7E30"
+ },
+ {
+  "start": "0x007201A0",
+  "note": "pointer from .text 0x002B84FC"
+ },
+ {
+  "start": "0x007213C0",
+  "note": "pointer from .text 0x002B84CC"
+ },
+ {
+  "start": "0x007222B0",
+  "note": "pointer from .text 0x002B86AC"
+ },
+ {
+  "start": "0x007278E0",
+  "note": "pointer from .text 0x002B8ACC"
+ },
+ {
+  "start": "0x007317C0",
+  "note": "pointer from CROSOADS 0x00733E75"
+ },
+ {
+  "start": "0x007385A0",
+  "note": "pointer from HOSTAGE 0x0076B7EE"
+ },
+ {
+  "start": "0x0073AA50",
+  "note": "pointer from .text 0x002B94EC"
+ },
+ {
+  "start": "0x00740130",
+  "note": "pointer from .text 0x002BA33C"
+ },
+ {
+  "start": "0x007458A0",
+  "note": "pointer from HOSTAGE 0x00764454"
+ },
+ {
+  "start": "0x00753590",
+  "note": "pointer from .text 0x002BADDC"
+ },
+ {
+  "start": "0x007590D0",
+  "note": "pointer from HOSTAGE 0x0076BB95"
+ },
+ {
+  "start": "0x0075D1D0",
+  "note": "pointer from HOSTAGE 0x00767206"
+ },
+ {
+  "start": "0x00763C10",
+  "note": "pointer from HOSTAGE 0x00764024"
+ },
+ {
+  "start": "0x007684F0",
+  "note": "pointer from HOSTAGE 0x00769309"
+ },
+ {
+  "start": "0x0077AAC0",
+  "note": "pointer from .text 0x002BC345"
+ },
+ {
+  "start": "0x0077B5C0",
+  "note": "pointer from STLABERT 0x007934D4"
+ },
+ {
+  "start": "0x0077E440",
+  "note": "pointer from STLABERT 0x0079B9B6"
+ },
+ {
+  "start": "0x00782050",
+  "note": "pointer from STLABERT 0x0078EC8C"
+ },
+ {
+  "start": "0x00782760",
+  "note": "pointer from STLABERT 0x0078DC5D"
+ },
+ {
+  "start": "0x00783250",
+  "note": "pointer from .text 0x002BC7DC"
+ },
+ {
+  "start": "0x00784400",
+  "note": "pointer from .text 0x002BC8CC"
+ },
+ {
+  "start": "0x0078AB60",
+  "note": "pointer from STLABERT 0x0079DDD3"
+ },
+ {
+  "start": "0x007B0480",
+  "note": "pointer from MACE2 0x007FCFD8"
+ },
+ {
+  "start": "0x007B35D0",
+  "note": "pointer from MACE2 0x007C77F8"
+ },
+ {
+  "start": "0x007B47B0",
+  "note": "pointer from .text 0x002BEE5C"
+ },
+ {
+  "start": "0x007C45B0",
+  "note": "pointer from MACE2 0x007D17E1"
+ },
+ {
+  "start": "0x007DD2A0",
+  "note": "pointer from MACE2 0x007F4DDA"
+ },
+ {
+  "start": "0x007EB0E0",
+  "note": "pointer from .text 0x002C020B"
+ },
+ {
+  "start": "0x007FC450",
+  "note": "pointer from .text 0x002C037C"
+ },
+ {
+  "start": "0x007FE4A0",
+  "note": "pointer from MACE2 0x007FFABC"
+ },
+ {
+  "start": "0x0080A690",
+  "note": "pointer from CHAMBOIS 0x0082AA1B"
+ },
+ {
+  "start": "0x0080E7D0",
+  "note": "pointer from CHAMBOIS 0x00815F99"
+ },
+ {
+  "start": "0x00811260",
+  "note": "pointer from .text 0x002C0D5C"
+ },
+ {
+  "start": "0x00812010",
+  "note": "pointer from CHAMBOIS 0x008315DC"
+ },
+ {
+  "start": "0x008154A0",
+  "note": "pointer from CHAMBOIS 0x00844F48"
+ },
+ {
+  "start": "0x0081D030",
+  "note": "pointer from .text 0x002C1460"
+ },
+ {
+  "start": "0x0081E700",
+  "note": "pointer from CHAMBOIS 0x00847874"
+ },
+ {
+  "start": "0x008296C0",
+  "note": "pointer from .text 0x002C18BC"
+ },
+ {
+  "start": "0x0082A0C0",
+  "note": "pointer from .text 0x002C18EC"
+ },
+ {
+  "start": "0x00837BA0",
+  "note": "pointer from .text 0x002C1DDC"
+ },
+ {
+  "start": "0x00852230",
+  "note": "pointer from .text 0x002C21EC"
+ },
+ {
+  "start": "0x00852DE0",
+  "note": "pointer from .text 0x002C22CC"
+ }
+]

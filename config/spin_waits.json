@@ -1,0 +1,4 @@
+{"about": "Busy-wait loops lowered to RECOMP_SPIN_WAIT (XDK 5849 D3D8).", "auto": false, "sites": [
+ {"va": "0x0049A780", "note": "KickOff (sub_0049A760): polls bit 16 of 0x100410 until the GPU clears it."},
+ {"va": "0x0049A870", "note": "KickOff inlined in sub_0049A830."},
+ {"va": "0x0049A920", "note": "KickOff inlined in sub_0049A8E0."}]}
