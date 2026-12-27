@@ -222,5 +222,253 @@
  {
   "start": "0x0080E850",
   "note": "only its address is taken, by a mov or push in the code"
+ },
+ {
+  "start": "0x002CF940",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x002E3980",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x002E3E20",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x002F5BB0",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x0031DB30",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x003240A0",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x00324360",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x003253C0",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x0032A8E0",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x00339170",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x0033E660",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x00343310",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x003440F0",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x003444D0",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x003448E0",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x00344BC0",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x00345580",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x00345960",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x00345B50",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x00345D40",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x00346010",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x003461E0",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x003466B0",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x00346980",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x00346C40",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x0034F5B0",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x0035A870",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x0037BB60",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x0039B510",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x003BBE00",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x003BE1F0",
+  "note": "hole in .text with an exception prologue"
+ },
+ {
+  "start": "0x004E7930",
+  "note": "hole in SAINT_LO with an exception prologue"
+ },
+ {
+  "start": "0x004EB770",
+  "note": "pointer from SAINT_LO 0x004F25D3"
+ },
+ {
+  "start": "0x005237D0",
+  "note": "pointer from SAINT_LO 0x0052AB43"
+ },
+ {
+  "start": "0x0053FDB0",
+  "note": "hole in NIGHDROP with an exception prologue"
+ },
+ {
+  "start": "0x0056EF30",
+  "note": "hole in ISLAND with an exception prologue"
+ },
+ {
+  "start": "0x0057D260",
+  "note": "hole in ISLAND with an exception prologue"
+ },
+ {
+  "start": "0x005862C0",
+  "note": "hole in ISLAND with an exception prologue"
+ },
+ {
+  "start": "0x00593970",
+  "note": "hole in ISLAND with an exception prologue"
+ },
+ {
+  "start": "0x005A2910",
+  "note": "hole in ISLAND with an exception prologue"
+ },
+ {
+  "start": "0x005D2660",
+  "note": "hole in MAYEIDGE with an exception prologue"
+ },
+ {
+  "start": "0x005E7C30",
+  "note": "hole in MAYEIDGE with an exception prologue"
+ },
+ {
+  "start": "0x00605D10",
+  "note": "hole in FALAROAD with an exception prologue"
+ },
+ {
+  "start": "0x0065CA00",
+  "note": "hole in BLACARON with an exception prologue"
+ },
+ {
+  "start": "0x00668860",
+  "note": "pointer from .text 0x002B224C"
+ },
+ {
+  "start": "0x0066A5E0",
+  "note": "hole in BLACARON with an exception prologue"
+ },
+ {
+  "start": "0x0066D1E0",
+  "note": "hole in BLACARON with an exception prologue"
+ },
+ {
+  "start": "0x0069ABB0",
+  "note": "hole in FOREST with an exception prologue"
+ },
+ {
+  "start": "0x006C0430",
+  "note": "hole in LAISIVER with an exception prologue"
+ },
+ {
+  "start": "0x006C0880",
+  "note": "hole in LAISIVER with an exception prologue"
+ },
+ {
+  "start": "0x006C8AC0",
+  "note": "hole in LAISIVER with an exception prologue"
+ },
+ {
+  "start": "0x006FA110",
+  "note": "hole in CROSOADS with an exception prologue"
+ },
+ {
+  "start": "0x00716DD0",
+  "note": "hole in CROSOADS with an exception prologue"
+ },
+ {
+  "start": "0x0071EBC0",
+  "note": "hole in CROSOADS with an exception prologue"
+ },
+ {
+  "start": "0x00774020",
+  "note": "hole in STLABERT with an exception prologue"
+ },
+ {
+  "start": "0x0077A910",
+  "note": "hole in STLABERT with an exception prologue"
+ },
+ {
+  "start": "0x007A5D50",
+  "note": "hole in MACE2 with an exception prologue"
+ },
+ {
+  "start": "0x007A93E0",
+  "note": "hole in MACE2 with an exception prologue"
+ },
+ {
+  "start": "0x007B9950",
+  "note": "hole in MACE2 with an exception prologue"
+ },
+ {
+  "start": "0x007D2390",
+  "note": "hole in MACE2 with an exception prologue"
+ },
+ {
+  "start": "0x0081C890",
+  "note": "hole in CHAMBOIS with an exception prologue"
+ },
+ {
+  "start": "0x0081D3F0",
+  "note": "hole in CHAMBOIS with an exception prologue"
  }
 ]

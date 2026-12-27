@@ -3,7 +3,7 @@
 
 find_seeds.py default.xbe functions.json > seed_functions.json
 A candidate is a 32-bit value in the image that points into code, is no known function start, follows
-padding or a return, and disassembles cleanly to a return or a jump."""
+padding, a return or the end of a known function, and disassembles cleanly to a return or a jump."""
 import bisect
 import json
 import struct
@@ -62,7 +62,8 @@ for name, va, ra, rs in secs:
         if step == 1 and d[ra + off - 1] not in (0x68, 0xC7, 0xB8, 0xB9, 0xBA, 0xBB, 0xBD, 0xBE, 0xBF) and d[ra + off - 3:ra + off - 1] != b"\xc7\x05" \
                 and not any(d[ra + off - k] == 0xC7 for k in (2, 3, 4, 6, 7)):
             continue
-        if not (prev in (0xCC, 0x90, 0xC3) or d[raw - 3] == 0xC2):
+        after = i >= 0 and spans[i][1] == p and p % 16 == 0     # right behind a function that ends in a loop, no padding
+        if not (after or prev in (0xCC, 0x90, 0xC3) or d[raw - 3] == 0xC2):
             continue
         if inside and prev != 0xCC:        # a jump table's target or a label
             continue
