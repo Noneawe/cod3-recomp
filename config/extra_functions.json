@@ -470,5 +470,13 @@
  {
   "start": "0x0081D3F0",
   "note": "hole in CHAMBOIS with an exception prologue"
+ },
+ {
+  "start": "0x004EB8C0",
+  "note": "pointer from SAINT_LO 0x004F26E4, behind 0x004EB770"
+ },
+ {
+  "start": "0x0060EB90",
+  "note": "hole in FALAROAD"
  }
 ]
